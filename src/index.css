@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ivory: #FAF7F2;
+  --bg-ivory-soft: #F4EFE6;
+  --indigo-royal: #231F42;
+  --lilac-soft: #B8ADD2;
+  --gold-champagne: #C8A96E;
+  --gold-antique: #A6864B;
+  --midnight-navy: #0B1021;
+  --moroccan-emerald: #234237;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: var(--bg-ivory);
+    color: #1A1822;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  /* Accessible high-visibility focus rings */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #C8A96E;
+    outline-offset: 3px;
+  }
+}
+
+/* Custom Moroccan architectural arch frames */
+.arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.arch-frame-subtle {
+  border-top-left-radius: 260px;
+  border-top-right-radius: 260px;
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+/* Hairline engraved luxury borders */
+.engraved-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(200, 169, 110, 0.45) 20%,
+    rgba(200, 169, 110, 0.75) 50%,
+    rgba(200, 169, 110, 0.45) 80%,
+    transparent 100%
+  );
+}
+
+.engraved-rule-lilac {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(184, 173, 210, 0.35) 25%,
+    rgba(184, 173, 210, 0.7) 50%,
+    rgba(184, 173, 210, 0.35) 75%,
+    transparent 100%
+  );
+}
+
+/* Subtle architectural zellige geometric watermark grid (restrained) */
+.zellige-lattice-light {
+  background-image: radial-gradient(rgba(35, 31, 66, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.zellige-lattice-dark {
+  background-image: radial-gradient(rgba(200, 169, 110, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Hide scrollbars cleanly where horizontal editorial rails are used */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
